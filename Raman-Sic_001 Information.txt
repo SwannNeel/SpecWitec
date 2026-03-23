@@ -1,0 +1,36 @@
+Raman-Sic_001
+
+General:
+System ID:	130-1200-438
+Time:	5:25:28 PM
+Date:	Monday, March 16, 2026
+User Name:	user
+Sample Name:	
+Configuration:	Raman 532
+
+UHTS300:
+Excitation Wavelength [nm]:	532.060
+Grating:	G2: 1800 g/mm BLZ=500nm
+Center Wavelength [nm]:	555.714
+Spectral Center [rel. 1/cm]:	800.001
+
+DV401_BV:
+Width [Pixels]:	1024
+Height [Pixels]:	127
+Temperature [°C]:	-60
+Integration Time [s]:	10.09590
+Camera Serial Nr.:	9424
+AD Converters:	AD1 (16Bit)
+Vertical Shift Speed [µs]:	[8.25]
+Horizontal Shift Speed [MHz]:	0.033
+Preamplifier Gain:	1
+ReadMode:	Single Track (Row 50 -> 70)
+
+Number Of Accumulations:	1
+Integration Time [s]:	10.09590
+
+Sample Location (global position):
+Position X [µm]:	-843.076
+Position Y [µm]:	91.647
+Position Z [µm]:	0.000
+

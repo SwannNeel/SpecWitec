@@ -1,0 +1,45 @@
+nanowire-scan_001
+
+General:
+System ID:	130-1200-438
+Time:	4:46:11 PM
+Date:	Monday, March 16, 2026
+User Name:	user
+Sample Name:	
+Configuration:	Raman 532
+
+Image Scan:
+Points per Line:	50
+Lines per Image:	5
+Scan Width [µm]:	50.000
+Scan Height [µm]:	5.000
+Scan Origin X [µm]:	25.142
+Scan Origin Y [µm]:	-3.445
+Scan Origin Z [µm]:	0.000
+Z-Rotation [°]:	-12.000
+Scan Speed [s/Line]:	250.000
+Retrace Speed [s/Line]:	0.500
+Integration Time [s]:	5
+
+UHTS300:
+Excitation Wavelength [nm]:	532.060
+Grating:	G1: 600 g/mm BLZ=500nm
+Center Wavelength [nm]:	633.117
+Spectral Center [rel. 1/cm]:	3000.000
+
+DV401_BV:
+Width [Pixels]:	1024
+Height [Pixels]:	127
+Temperature [°C]:	-60
+Integration Time [s]:	5.03269
+Camera Serial Nr.:	9424
+AD Converters:	AD1 (16Bit)
+Vertical Shift Speed [µs]:	[8.25]
+Horizontal Shift Speed [MHz]:	0.033
+Preamplifier Gain:	1
+ReadMode:	Full Vertical Binning
+
+Sample Positioner:
+Position X [µm]:	-905.700
+Position Y [µm]:	104.300
+

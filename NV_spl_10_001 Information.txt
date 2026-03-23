@@ -1,0 +1,36 @@
+NV_spl_10_001
+
+General:
+System ID:	130-1200-438
+Time:	1:25:18 PM
+Date:	Tuesday, March 17, 2026
+User Name:	user
+Sample Name:	
+Configuration:	Raman 532
+
+UHTS300:
+Excitation Wavelength [nm]:	532.060
+Grating:	G1: 600 g/mm BLZ=500nm
+Center Wavelength [nm]:	700.000
+Spectral Center [nm]:	700.000
+
+DV401_BV:
+Width [Pixels]:	1024
+Height [Pixels]:	127
+Temperature [°C]:	-60
+Integration Time [s]:	1.09591
+Camera Serial Nr.:	9424
+AD Converters:	AD1 (16Bit)
+Vertical Shift Speed [µs]:	[8.25]
+Horizontal Shift Speed [MHz]:	0.033
+Preamplifier Gain:	1
+ReadMode:	Single Track (Row 50 -> 70)
+
+Number Of Accumulations:	20
+Integration Time [s]:	1.09591
+
+Sample Location (global position):
+Position X [µm]:	-996.794
+Position Y [µm]:	-248.430
+Position Z [µm]:	0.000
+

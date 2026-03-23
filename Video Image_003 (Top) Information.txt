@@ -1,0 +1,22 @@
+Video Image_003 (Top)
+
+General:
+System ID:	130-1200-438
+Time:	1:32:21 PM
+Date:	Tuesday, March 17, 2026
+User Name:	user
+Sample Name:	
+Configuration:	Raman 532
+
+Video System:
+Video View Port:	Nikon 50x
+Objective Magnification:	50.0
+Projected Pixel Width [µm]:	0.201
+Projected Pixel Height [µm]:	0.201
+Accumulations per Image:	10
+
+Sample Location (global position):
+Position X [µm]:	-2581.494
+Position Y [µm]:	-521.330
+Position Z [µm]:	0.000
+
